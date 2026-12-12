@@ -1,0 +1,13 @@
+*
+!*/
+!*.py
+!requirements*.txt
+!README.md
+!.gitignore
+.venv/
+venv/
+__pycache__/
+build/
+dist/
+data/
+models/
